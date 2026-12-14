@@ -13,7 +13,7 @@ permissions:
 jobs:
   check-make-generate:
     name: Ensure all modules are generated
-    runs-on: ubuntu-latest
+    runs-on: commure-rops-4c8g
 
     steps:
       - name: Checkout code
